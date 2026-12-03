@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>旅行助理 12/4–12/8 新加坡・吉隆坡・檳城</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#111;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+#app{max-width:720px;margin:0 auto;padding:0 16px 40px}
+.eyebrow{font-size:26px;font-weight:700;color:#1a4fa0;margin-top:22px}
+h1{font-size:50px;line-height:1.15;margin:6px 0 4px}
+.meta{font-size:28px;color:#444;line-height:1.4}
+.hero{margin-top:14px;border-radius:18px;overflow:hidden;height:230px;background:#ddd}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.lead{font-size:32px;line-height:1.5;margin-top:14px}
+.day{margin-top:24px;padding:20px 18px 24px;background:#f5f6f8;border:2px solid #d9dce2;border-left-width:14px;border-radius:20px}
+.day .d{font-size:44px;font-weight:800;line-height:1.2}
+.day .r{font-size:32px;font-weight:700;color:#1a4fa0;margin-top:4px}
+.day .l{font-size:30px;line-height:1.45;margin-top:8px}
+.ph{margin-top:16px}
+.ph img{display:block;width:100%;height:auto;border-radius:14px;background:#e6e8ec}
+.cap{font-size:20px;line-height:1.35;color:#555;margin-top:6px}
+.lab{font-size:26px;font-weight:800;color:#1a4fa0;margin-top:20px}
+.btn{display:block;width:100%;text-align:left;min-height:72px;padding:16px 18px;margin-top:10px;font:inherit;font-size:30px;line-height:1.35;font-weight:700;color:#111;background:#fff;border:3px solid #8a93a3;border-radius:16px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn:active{background:#e8eefb}
+.btn small{display:block;font-size:24px;font-weight:400;color:#555;margin-top:2px}
+.nohotel{font-size:30px;margin-top:10px}
+.back{display:block;width:100%;min-height:80px;padding:16px 20px;font:inherit;font-size:34px;font-weight:700;color:#fff;background:#1a4fa0;border:none;border-radius:18px;cursor:pointer;margin-top:18px}
+.kind{font-size:26px;font-weight:700;color:#1a4fa0;margin-top:22px}
+.title{font-size:46px;font-weight:800;line-height:1.2;margin-top:4px}
+.sub{font-size:30px;line-height:1.4;margin-top:6px;color:#444}
+.fl{margin-top:22px;padding:18px 18px 22px;background:#e6efff;border-radius:18px}
+.fl .c{font-size:44px;font-weight:800;color:#12397a}
+.fl .a{font-size:32px;font-weight:700;margin-top:8px}
+.fl .dt{font-size:28px;color:#444;margin-top:4px}
+.fl .k{margin-top:16px;font-size:24px;font-weight:700;color:#12397a}
+.fl .t{font-size:40px;font-weight:800;line-height:1.25}
+.fl .p{font-size:30px}
+.p1{font-size:32px;line-height:1.55;margin-top:22px}
+.menu{margin-top:32px}
+.menu h2{font-size:38px;font-weight:800;color:#12397a;margin:0}
+.menu .n{font-size:26px;line-height:1.4;margin-top:6px;color:#444}
+.menu .row{margin-top:14px;padding:14px 16px;background:#f5f6f8;border:2px solid #d9dce2;border-radius:14px}
+.menu .z{font-size:34px;font-weight:800;line-height:1.3}
+.menu .e{font-size:24px;line-height:1.4;margin-top:4px;color:#444}
+.foot{font-size:20px;line-height:1.5;color:#666;margin-top:34px;border-top:1px solid #ddd;padding-top:14px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+var DATA = {"P":{"seatSx":{"src":"asset:jx771.jpg","ratio":"1920/1280","alt":"星宇航空商務艙座椅","cap":"星宇商務艙。照片：Melv_L，CC BY-SA 2.0"},"seatSq":{"src":"asset:sq108.jpg","ratio":"1920/1440","alt":"新加坡航空商務艙座椅","cap":"新加坡航空商務艙。照片：Edwin Leong，CC BY-SA 2.0"},"seatMh":{"src":"asset:mh1143.jpg","ratio":"1920/1280","alt":"馬來西亞航空商務艙座椅","cap":"馬來西亞航空商務艙。照片：Jahurz93，CC BY 4.0"},"xmas":{"src":"asset:jx726.jpg","ratio":"1920/960","alt":"濱海灣花園夜裡亮起的耶誕燈飾","cap":"照片：Christmas Wonderland 官網"},"andaz":{"src":"asset:andaz.jpg","ratio":"1800/2122","alt":"Andaz 酒店外觀、屋頂泳池、海景大床房與套房","cap":"照片：Andaz Singapore／Hyatt 官方圖庫"},"parkhyatt":{"src":"asset:parkhyatt.jpg","ratio":"1800/2651","alt":"Park Hyatt 所在的 Merdeka 118 大樓、Park Suite 套房與餐廳","cap":"照片：Park Hyatt Kuala Lumpur／Hyatt 官方"},"millen":{"src":"asset:millen.jpg","ratio":"1800/2234","alt":"The Millen 酒店外觀與 Straits Loft 套房","cap":"上：外觀，照片：The Millen Penang，CC BY-SA 4.0。其餘：Straits Loft 套房，照片：The Millen 官網"},"summer":{"src":"asset:summer.jpg","ratio":"1800/2531","alt":"夏苑的用餐區與招牌菜","cap":"照片：夏苑官網"},"gardens":{"src":"asset:gardens.jpg","ratio":"1920/1080","alt":"耶誕市集夜裡滿園的燈光","cap":"照片：Christmas Wonderland 官網"},"petronas":{"src":"asset:petronas.jpg","ratio":"1920/1280","alt":"夜晚的吉隆坡雙峰塔","cap":"照片：Bruce Poon，CC BY-SA 4.0"},"petaling":{"src":"asset:petaling.jpg","ratio":"1920/1280","alt":"吉隆坡茨廠街入口的紅色牌樓","cap":"茨廠街。照片：Shesmax，CC BY-SA 4.0"},"batu":{"src":"asset:batu.jpg","ratio":"800/1200","alt":"黑風洞的彩色階梯","cap":"照片：馬來西亞旅遊局官網","w":"65%"},"ptday":{"src":"asset:khoo.jpg","ratio":"1200/800","alt":"白天的吉隆坡雙峰塔","cap":"照片：馬來西亞旅遊局官網"},"akar":{"src":"asset:bishop.jpg","ratio":"1600/1053","alt":"akar 用的馬來西亞當地食材","cap":"照片：akar 官網"},"rasa":{"src":"asset:beach.jpg","ratio":"1800/1206","alt":"Rasa Sayang 的娘惹菜","cap":"照片：Rasa Sayang 官網"},"heritage":{"src":"asset:mansion.jpg","ratio":"1800/1811","alt":"娘惹博物館、邱公司與姓氏橋一帶","cap":"娘惹博物館、邱公司：Supanut Arunoprayote，CC BY 4.0。姓氏橋一帶：Cmglee，CC BY-SA 3.0"},"pghillCover":{"src":"asset:jetty.jpg","ratio":"1600/900","alt":"升旗山上的環形步道","cap":"照片：馬來西亞旅遊局官網"},"concubine":{"src":"asset:concubine.jpg","ratio":"1920/2560","alt":"怡保二奶巷的窄巷","cap":"","w":"70%"},"louwong":{"src":"asset:louwong.jpg","ratio":"1920/1440","alt":"怡保老黃芽菜雞餐廳門面","cap":""},"pghill":{"src":"asset:pghill.jpg","ratio":"1800/2228","alt":"升旗山的環形步道與纜車","cap":"上：馬來西亞旅遊局官網。下：纜車，照片：Ouishoebean，CC BY-SA 3.0"}},"ITEMS":[{"id":"jx771","kind":"flight","title":"星宇航空 JX771","sub":"12/4（五）桃園 → 新加坡","short":"星宇 JX771 桃園到新加坡","hint":"商務艙","flight":{"airline":"星宇航空","no":"JX771","date":"12/4（五）","from":"桃園 TPE","dep":"08:25","to":"新加坡 SIN","arr":"13:25"},"intro":[],"photos":[{"src":"asset:jx771.jpg","ratio":"1920/1280","alt":"星宇航空商務艙座椅","cap":"星宇商務艙。照片：Melv_L，CC BY-SA 2.0"}]},{"id":"sq108","kind":"flight","title":"新加坡航空 SQ108","sub":"12/5（六）新加坡 → 吉隆坡","short":"新航 SQ108 新加坡到吉隆坡","hint":"商務艙","flight":{"airline":"新加坡航空","no":"SQ108","date":"12/5（六）","from":"新加坡 SIN","dep":"09:15","to":"吉隆坡 KUL","arr":"10:20"},"intro":[],"photos":[{"src":"asset:sq108.jpg","ratio":"1920/1440","alt":"新加坡航空商務艙座椅","cap":"新加坡航空商務艙。照片：Edwin Leong，CC BY-SA 2.0"}]},{"id":"mh1143","kind":"flight","title":"馬來西亞航空 MH1143","sub":"12/8（二）檳城 → 吉隆坡","short":"馬航 MH1143 檳城到吉隆坡","hint":"商務艙","flight":{"airline":"馬來西亞航空","no":"MH1143","date":"12/8（二）","from":"檳城 PEN","dep":"10:55","to":"吉隆坡 KUL","arr":"12:00"},"intro":[],"photos":[{"src":"asset:mh1143.jpg","ratio":"1920/1280","alt":"馬來西亞航空商務艙座椅","cap":"馬來西亞航空商務艙。照片：Jahurz93，CC BY 4.0"}]},{"id":"jx726","kind":"flight","title":"星宇航空 JX726","sub":"12/8（二）吉隆坡 → 桃園","short":"星宇 JX726 吉隆坡回台北","hint":"商務艙","flight":{"airline":"星宇航空","no":"JX726","date":"12/8（二）","from":"吉隆坡 KUL","dep":"16:25","to":"桃園 TPE","arr":"21:45"},"intro":[],"photos":[{"src":"asset:jx771.jpg","ratio":"1920/1280","alt":"星宇航空商務艙座椅","cap":"星宇商務艙。照片：Melv_L，CC BY-SA 2.0"}]},{"id":"car5","kind":"car","title":"12/5 包車","sub":"吉隆坡全天","short":"包車（全天）","hint":"司機全天接送","intro":["今天全程有司機接送，不用自己叫車。"],"photos":[]},{"id":"car6","kind":"car","title":"12/6 包車","sub":"吉隆坡到檳城","short":"包車（全天）","hint":"吉隆坡到檳城","intro":["今天由吉隆坡坐車到檳城，中間有午餐和休息，一路有司機接送。"],"photos":[]},{"id":"car7","kind":"car","title":"12/7 包車","sub":"檳城全天","short":"包車（全天）","hint":"檳城市區","intro":["今天都在檳城市區，有司機接送，路程不長。"],"photos":[]},{"id":"depart8","kind":"sight","title":"早餐、退房、去機場","sub":"12/8 檳城","short":"早餐、退房、去機場","hint":"檳城","intro":["最後一個早上不排景點，從容吃早餐、退房，再搭車去檳城機場。"],"photos":[]},{"id":"kul8","kind":"sight","title":"吉隆坡機場轉機","sub":"12/8 吉隆坡","short":"吉隆坡機場轉機","hint":"轉機回台北","intro":["在吉隆坡機場吃午餐、休息，再搭星宇回台北。"],"photos":[]},{"id":"andaz","kind":"hotel","title":"Andaz Singapore","sub":"12/4 住 1 晚","short":"Andaz Singapore","hint":"新加坡 Bugis","intro":["Andaz 是凱悅集團的酒店，位在 Bugis，下樓就是地鐵站。附近有甘榜格南、小印度和哈芝巷，逛街吃東西都方便。","訂的房型：Andaz Suite King（套房）和 King Sea View Deluxe（海景大床房）。上面的照片有酒店外觀、屋頂泳池，以及這兩種房型。"],"photos":[{"src":"asset:andaz.jpg","ratio":"1800/2122","alt":"Andaz 酒店外觀、屋頂泳池、海景大床房與套房","cap":"照片：Andaz Singapore／Hyatt 官方圖庫"}]},{"id":"parkhyatt","kind":"hotel","title":"Park Hyatt Kuala Lumpur","sub":"12/5 住 1 晚","short":"Park Hyatt Kuala Lumpur","hint":"吉隆坡 Merdeka 118","intro":["Park Hyatt 在馬來西亞最高的大樓 Merdeka 118 裡，大廳在 75 樓，客房在 100 樓以上，視野很開闊。","訂的房型：Park Suite 1 King（套房）和 1 King Bed 客房。上面的照片有大樓外觀、Park Suite 客廳和臥室，以及酒店的餐廳。"],"photos":[{"src":"asset:parkhyatt.jpg","ratio":"1800/2651","alt":"Park Hyatt 所在的 Merdeka 118 大樓、Park Suite 套房與餐廳","cap":"照片：Park Hyatt Kuala Lumpur／Hyatt 官方"}]},{"id":"millen","kind":"hotel","title":"The Millen Penang","sub":"12/6、12/7 住 2 晚","short":"The Millen Penang","hint":"檳城","intro":["The Millen 是檳城的 Art Deco 風格酒店，所在的路以前是有錢人聚居的老街，有些套房面向海。","訂的房型：Straits Loft 套房。上面的照片有酒店外觀，以及這種房型的客廳、臥室和浴室。"],"photos":[{"src":"asset:millen.jpg","ratio":"1800/2234","alt":"The Millen 酒店外觀與 Straits Loft 套房","cap":"上：外觀，照片：The Millen Penang，CC BY-SA 4.0。其餘：Straits Loft 套房，照片：The Millen 官網"}]},{"id":"summer","kind":"food","title":"夏苑 Summer Pavilion","sub":"12/4（五）晚餐 18:45","short":"晚餐 夏苑 18:45","hint":"米其林一星粵菜","intro":["夏苑在新加坡麗思卡爾頓美年酒店 3 樓，是米其林一星的粵菜餐廳，自 2016 年起獲星。主廚做菜重視食材原本的味道，環境優雅。","上面的照片有用餐區、餐桌氣氛，和招牌菜。"],"photos":[{"src":"asset:summer.jpg","ratio":"1800/2531","alt":"夏苑的用餐區與招牌菜","cap":"照片：夏苑官網"}],"menu":{"title":"官網菜單上的招牌菜","note":"以現場菜單為準，可單點。","rows":[["椰皇花膠響螺燉雞湯","Double-boiled Sea Whelk Soup with Fish Maw, in Whole Coconut"],["陳皮鹹檸檬蒸東星斑","Steamed Dong Xing Grouper, Aged Chenpi & Salted Lemon"],["茶葉燻鴨","Marinated Smoked Duck, Chinese Tea Leaves"],["加拿大龍蝦泡飯","Poached Rice, Canadian Lobster Meat"],["夏苑佛跳牆","Summer Pavilion Monk Jump Over The Wall"],["清燉魚骨花膠湯","Double-boiled Fish Bone Soup, Fish Maw, Wolfberry"]]}},{"id":"xmas","kind":"event","title":"Christmas Wonderland","sub":"濱海灣花園耶誕市集・夏苑晚餐後","short":"Christmas Wonderland 耶誕市集","hint":"濱海灣花園・晚餐後看燈","intro":["這是濱海灣花園每年耶誕季的大型夜間市集，滿園的燈飾閃閃發亮。最大的亮點是 20 公尺高的 Spalliera 燈飾，今年還有新的 Elf Treehouse。","園區裡有一排節慶小屋、燈光隧道和遊樂設施。吃完夏苑的晚餐，來看燈、散步，是很好的收尾。"],"photos":[{"src":"asset:jx726.jpg","ratio":"1920/960","alt":"濱海灣花園夜裡亮起的耶誕燈飾","cap":"照片：Christmas Wonderland 官網"},{"src":"asset:gardens.jpg","ratio":"1920/1080","alt":"耶誕市集夜裡滿園的燈光","cap":"照片：Christmas Wonderland 官網"}]},{"id":"hokow","kind":"food","title":"何九海南茶店","sub":"12/5（六）午餐","short":"午餐 何九海南茶店","hint":"老式海南茶店","intro":["何九是 1956 年開始的老式海南茶店，就在吉隆坡茨廠街旁。咖啡、茶和烤麵包都是老味道。"],"photos":[{"src":"asset:petaling.jpg","ratio":"1920/1280","alt":"吉隆坡茨廠街入口的紅色牌樓","cap":"茨廠街。照片：Shesmax，CC BY-SA 4.0"}]},{"id":"petaling","kind":"sight","title":"茨廠街與 BookXcess","sub":"12/5 下午","short":"茨廠街","hint":"吉隆坡華人老街","intro":["茨廠街是吉隆坡的華人老街，入口有紅色的牌樓，兩旁都是小店和小吃攤。附近的 BookXcess 是一間大型書店，可以順路逛逛。"],"photos":[{"src":"asset:petaling.jpg","ratio":"1920/1280","alt":"吉隆坡茨廠街入口的紅色牌樓","cap":"茨廠街。照片：Shesmax，CC BY-SA 4.0"}]},{"id":"petronas","kind":"sight","title":"雙峰塔","sub":"12/5 吉隆坡","short":"雙峰塔","hint":"吉隆坡地標","intro":["雙峰塔是吉隆坡最有名的地標，兩座塔中間有一座空中天橋，夜裡燈光特別漂亮。"],"photos":[{"src":"asset:khoo.jpg","ratio":"1200/800","alt":"白天的吉隆坡雙峰塔","cap":"照片：馬來西亞旅遊局官網"},{"src":"asset:petronas.jpg","ratio":"1920/1280","alt":"夜晚的吉隆坡雙峰塔","cap":"照片：Bruce Poon，CC BY-SA 4.0"}]},{"id":"akar","kind":"food","title":"akar","sub":"12/5（六）晚餐 18:00","short":"晚餐 akar 18:00","hint":"米其林一星","intro":["akar 在吉隆坡 TTDI，2026 年首度拿到米其林一星。主廚 Aidan Low 用馬來西亞的食材，做出帶有日式和法式風格的料理。"],"photos":[{"src":"asset:bishop.jpg","ratio":"1600/1053","alt":"akar 用的馬來西亞當地食材","cap":"照片：akar 官網"}],"menu":{"title":"官網晚餐菜單","note":"這是官網上的品嚐套餐，依季節和食材可能調整。","rows":[["小點","Palm Sugar & Coconut / Monkfish Liver 'Rojak' / Giant Bamboo"],["墨魚","Cuttlefish, Ensabi & Burnt Allium Jus"],["麵","Cassava Noodles, Tomato Trinity, Sawtooth Coriander"],["魚","Marble Goby, Fisherman's Broth, Starfruit Jelly, Tepus Chilli Oil"],["飯","Trader's Rice, Glazed Abalone, Lauk Pauk, Wild Herb Broth"],["甜點","Titi Lemon, Seasonal Mango, Burnt Lemon"],["甜點","Terengganu Melon, Curry Leaf, Jasmine Rice Foam"],["小點心","Sweet Memories"]]}},{"id":"batu","kind":"sight","title":"黑風洞","sub":"12/6（日）上午","short":"黑風洞","hint":"印度教洞穴廟","intro":["黑風洞是吉隆坡北邊的石灰岩洞穴，是印度教的廟。門口有一尊高大的金色神像，後面是一整排彩色階梯。"],"photos":[{"src":"asset:batu.jpg","ratio":"800/1200","alt":"黑風洞的彩色階梯","cap":"照片：馬來西亞旅遊局官網","w":"65%"}]},{"id":"louwong","kind":"food","title":"老黃芽菜雞","sub":"12/6（日）午餐・怡保","short":"午餐 老黃芽菜雞","hint":"怡保名店","intro":["老黃是怡保有名的芽菜雞店。白切雞淋上醬油和香油，配又脆又甜的怡保豆芽菜，是當地人的家鄉味。"],"photos":[{"src":"asset:louwong.jpg","ratio":"1920/1440","alt":"怡保老黃芽菜雞餐廳門面","cap":""}]},{"id":"ipoh","kind":"sight","title":"怡保老街","sub":"12/6 下午","short":"怡保二奶巷","hint":"老街散步","intro":["怡保是舊錫礦城，老街裡有窄巷、咖啡店和壁畫。二奶巷是最有名的一條小巷，伴手禮可以買新榮輝花生糖、奇峰豆腐花。"],"photos":[{"src":"asset:concubine.jpg","ratio":"1920/2560","alt":"怡保二奶巷的窄巷","cap":"","w":"70%"}]},{"id":"gaik","kind":"food","title":"Auntie Gaik Lean's Old School Eatery","sub":"12/6（日）晚餐","short":"晚餐 Auntie Gaik Lean's","hint":"米其林一星娘惹菜","intro":["Auntie Gaik Lean's 是檳城的娘惹菜餐廳，2022 年起獲米其林一星。店裡是 1960 年代風格的裝潢，像去別人家吃飯。"],"photos":[]},{"id":"pghill","kind":"sight","title":"升旗山","sub":"12/7（一）上午","short":"升旗山","hint":"搭纜車上山","intro":["升旗山是檳城最高的山，搭纜車只要幾分鐘就到山上。山頂比山下涼快，可以俯瞰喬治市和大海。"],"photos":[{"src":"asset:pghill.jpg","ratio":"1800/2228","alt":"升旗山的環形步道與纜車","cap":"上：馬來西亞旅遊局官網。下：纜車，照片：Ouishoebean，CC BY-SA 3.0"}]},{"id":"loong","kind":"food","title":"龍鳳茶室 Loong Fong Cafe","sub":"12/7（一）午餐","short":"午餐 龍鳳茶室","hint":"老式南洋茶室","intro":["龍鳳茶室在一棟百年老店屋裡，是懷舊的南洋茶室，在檳城的 Lebuh Pantai 上。"],"photos":[]},{"id":"heritage","kind":"sight","title":"喬治市世界遺產區導覽","sub":"12/7 下午","short":"世界遺產區導覽","hint":"華語導遊帶路","intro":["喬治市的老街區是世界遺產。我們請華語導遊帶著看娘惹博物館、邱公司、姓氏橋和海南會館天后宮，認識老檳城。"],"photos":[{"src":"asset:mansion.jpg","ratio":"1800/1811","alt":"娘惹博物館、邱公司與姓氏橋一帶","cap":"娘惹博物館、邱公司：Supanut Arunoprayote，CC BY 4.0。姓氏橋一帶：Cmglee，CC BY-SA 3.0"}]},{"id":"rasa","kind":"food","title":"Rasa Sayang Nyonya Cuisine","sub":"12/7（一）晚餐 18:30","short":"晚餐 Rasa Sayang","hint":"娘惹菜","intro":["Rasa Sayang 是檳城 Pulau Tikus 的娘惹菜餐廳，娘惹菜是華人和馬來風味融合的家常菜。"],"photos":[{"src":"asset:beach.jpg","ratio":"1800/1206","alt":"Rasa Sayang 的娘惹菜","cap":"照片：Rasa Sayang 官網"}],"menu":{"title":"官網菜單上的菜","note":"現場菜單可能不同，以店家為準。","rows":[["甲必丹雞","Kapitan Chicken"],["豆油肉","Tau Ewe Bak"],["娘惹咖哩肉骨茶","Nyonya Kari Bak Kut"],["亞參辣魚","Assam Pedas Fish"],["香草飯","Nasi Ulam"],["烏達","Otak-otak"],["摩摩喳喳","Bubur Cha Cha"]]}}],"DAYS":[{"date":"12/4（五）","route":"台北 → 新加坡","line":"一早飛到新加坡，晚上在夏苑吃飯，餐後去看耶誕燈飾。","cover":{"src":"asset:gardens.jpg","ratio":"1920/1080","alt":"耶誕市集夜裡滿園的燈光","cap":"照片：Christmas Wonderland 官網"},"transport":["jx771"],"stops":["summer"],"highlight":["xmas"],"hotel":"andaz"},{"date":"12/5（六）","route":"新加坡 → 吉隆坡","line":"早上飛到吉隆坡，逛老街，晚上吃 akar。","cover":{"src":"asset:petronas.jpg","ratio":"1920/1280","alt":"夜晚的吉隆坡雙峰塔","cap":"照片：Bruce Poon，CC BY-SA 4.0"},"transport":["sq108","car5"],"stops":["hokow","petaling","petronas","akar"],"hotel":"parkhyatt"},{"date":"12/6（日）","route":"吉隆坡 → 檳城","line":"看黑風洞、逛怡保，傍晚到檳城。","cover":{"src":"asset:batu.jpg","ratio":"800/1200","alt":"黑風洞的彩色階梯","cap":"照片：馬來西亞旅遊局官網","w":"65%"},"transport":["car6"],"stops":["batu","louwong","ipoh","gaik"],"hotel":"millen"},{"date":"12/7（一）","route":"檳城一整天","line":"上升旗山，下午逛老城區。","cover":{"src":"asset:jetty.jpg","ratio":"1600/900","alt":"升旗山上的環形步道","cap":"照片：馬來西亞旅遊局官網"},"transport":["car7"],"stops":["pghill","loong","heritage","rasa"],"hotel":"millen"},{"date":"12/8（二）","route":"檳城 → 吉隆坡 → 台北","line":"早上去機場，轉機後搭飛機回家。","cover":{"src":"asset:jx771.jpg","ratio":"1920/1280","alt":"星宇航空商務艙座椅","cap":"星宇商務艙。照片：Melv_L，CC BY-SA 2.0"},"transport":["mh1143","jx726"],"stops":["depart8","kul8"],"noHotel":"當天回台灣，不住宿"}],"KIND_LABEL":{"event":"活動亮點","flight":"飛機","car":"交通","hotel":"住宿","food":"餐廳","sight":"景點"}}
+;
+var P=DATA.P, ITEMS=DATA.ITEMS, DAYS=DATA.DAYS, KIND=DATA.KIND_LABEL;
+var COLORS=["#2f6fdc","#d9a400","#12a3b8","#2f6fdc","#d9a400"];
+var app=document.getElementById("app");
+var lastTap="", view="home";
+function byId(id){for(var i=0;i<ITEMS.length;i++){if(ITEMS[i].id===id)return ITEMS[i];}return null;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function src(s){return "img/"+s.replace("asset:","");}
+function photo(ph){
+  var w=ph.w?' style="width:'+ph.w+'"':'';
+  var c=ph.cap?'<div class="cap">'+esc(ph.cap)+'</div>':'';
+  return '<div class="ph"'+w+'><img loading="lazy" src="'+src(ph.src)+'" alt="'+esc(ph.alt)+'" style="aspect-ratio:'+ph.ratio+'">'+c+'</div>';
+}
+function itemBtn(id){var it=byId(id);return '<button type="button" class="btn" id="b-'+id+'" data-go="'+id+'">'+esc(it.short)+' ›<small>'+esc(it.hint)+'</small></button>';}
+function home(){
+  var h='<div class="eyebrow">新加坡 · 吉隆坡 · 檳城</div><h1>旅行助理</h1><div class="meta">12/4–12/8・林寬、林金水、謝淑霞、林芝</div>';
+  h+='<div class="hero"><img src="'+src(P.petronas.src)+'" alt="'+esc(P.petronas.alt)+'"></div>';
+  h+='<div class="lead">點下面的按鈕，可以看每一項的照片和介紹。</div>';
+  DAYS.forEach(function(d,i){
+    h+='<div class="day" style="border-left-color:'+COLORS[i]+'"><div class="d">'+esc(d.date)+'</div><div class="r">'+esc(d.route)+'</div><div class="l">'+esc(d.line)+'</div>';
+    h+=photo(d.cover);
+    h+='<div class="lab">飛機／交通</div>'+d.transport.map(itemBtn).join('');
+    h+='<div class="lab">行程</div>'+d.stops.map(itemBtn).join('');
+    if(d.highlight){h+='<div class="lab">晚餐後的活動亮點</div>'+d.highlight.map(itemBtn).join('');}
+    h+='<div class="lab">住宿</div>'+(d.hotel?itemBtn(d.hotel):'<div class="nohotel">'+esc(d.noHotel)+'</div>');
+    h+='</div>';
+  });
+  return h;
+}
+function flight(f){
+  return '<div class="fl"><div class="c">商務艙</div><div class="a">'+esc(f.airline)+' '+esc(f.no)+'</div><div class="dt">'+esc(f.date)+'</div>'
+  +'<div class="k">出發</div><div class="t">'+esc(f.dep)+'</div><div class="p">'+esc(f.from)+'</div>'
+  +'<div class="k">抵達</div><div class="t">'+esc(f.arr)+'</div><div class="p">'+esc(f.to)+'</div></div>';
+}
+function detail(it){
+  var h='<button type="button" class="back" data-go="home">← 返回</button><div class="kind">'+esc(KIND[it.kind])+'</div><div class="title">'+esc(it.title)+'</div><div class="sub">'+esc(it.sub)+'</div>';
+  if(it.flight)h+=flight(it.flight);
+  it.photos.forEach(function(p){h+=photo(p);});
+  it.intro.forEach(function(t){h+='<div class="p1">'+esc(t)+'</div>';});
+  if(it.menu){
+    h+='<div class="menu"><h2>'+esc(it.menu.title)+'</h2><div class="n">'+esc(it.menu.note)+'</div>';
+    it.menu.rows.forEach(function(r){h+='<div class="row"><div class="z">'+esc(r[0])+'</div>'+(r[1]?'<div class="e">'+esc(r[1])+'</div>':'')+'</div>';});
+    h+='</div>';
+  }
+  h+='<div style="margin-top:30px"><button type="button" class="back" data-go="home">← 返回</button></div>';
+  return h;
+}
+function render(){
+  app.innerHTML=(view==="home"?home():detail(byId(view)))+'<div class="foot">Grok Bot 於 2026 年 12 月 3 日整理。照片主要來自各飯店、餐廳和景點的官方網站與官方圖庫，少數來自維基共享資源，作者與授權標在照片下方；雙峰塔封面照片：Bruce Poon，CC BY-SA 4.0。</div>';
+  var tgt=(view==="home"&&lastTap)?document.getElementById("b-"+lastTap):null;
+  if(tgt){
+    requestAnimationFrame(function(){
+      var r=tgt.getBoundingClientRect();
+      window.scrollTo(0,Math.max(0,window.pageYOffset+r.top-(window.innerHeight/2)+(r.height/2)));
+    });
+  }else{window.scrollTo(0,0);}
+}
+function go(id,fromPop){
+  if(id!=="home"){lastTap=id;}
+  view=id;
+  if(!fromPop){
+    if(id==="home"){ if(history.state&&history.state.v&&history.state.v!=="home"){history.back();return;} }
+    else{ history.pushState({v:id},"","#"+id); }
+  }
+  render();
+}
+app.addEventListener("click",function(e){
+  var n=e.target;while(n&&n!==app&&!(n.getAttribute&&n.getAttribute("data-go")))n=n.parentNode;
+  if(n&&n!==app){go(n.getAttribute("data-go"));}
+});
+window.addEventListener("popstate",function(e){
+  var v=(e.state&&e.state.v)?e.state.v:"home";
+  if(v!=="home"&&!byId(v))v="home";
+  go(v,true);
+});
+if("scrollRestoration" in history){history.scrollRestoration="manual";}
+history.replaceState({v:"home"},"","#");
+render();
+</script>
+</body>
+</html>
